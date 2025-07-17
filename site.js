@@ -45,7 +45,10 @@ let conditionalCreate = async () => {
   let pk = 
       {
         challenge: Uint8Array.from([1, 2, 3, 4]),
-        rp: { name: "Passkey Upgrade Demo", id: "passkey-upgrade-demo.glitch.me" },
+        rp: { 
+          name: "Passkey Upgrade Demo",
+          id: window.location.hostname,
+        },
         user: {
           id: Uint8Array.from(userName.split("").map(c => c.codePointAt(0))),
           name: userName,
