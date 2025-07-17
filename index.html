@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="icon" href="https://glitch.com/favicon.ico" />
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>WebAuthn Passkey Upgrade Demo</title>
+    
+    <link rel="stylesheet" href="/style.css">
+    
+    <script src="/common.js" defer></script>
+    <script src="/script.js" defer></script>
+  </head>  
+  <body>
+    <h1>WebAuthn Passkey Upgrade Demo</h1>
+    
+    <div class="warning" id="warning" style="display: none;"></div>
+    <div class="error" id="error" style="display: none;"></div>
+    <div class="message" id="message" style="display: none;"></div>
+    
+    <form class="form-container" action="site.html" method="get">
+      <fieldset>
+      <label for="username">Username:</label>
+      <input name="username" id="login-username" value="" required autofocus/>
+      <label for="username">Password:</label>
+      <input id="password" value="" required type="password" autocomplete="current-password"/>
+      </fieldset>
+      <div class="button-box">
+        <button id="login" type="submit">
+          <strong>Log in</strong>
+        </button>
+      </div>
+    </form>
+    
+    <hr>
+    
+    <p>
+      TKTKTK
+    </p>
+  </body>
+</html>
