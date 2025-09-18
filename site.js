@@ -1,5 +1,10 @@
 let conditionalCreate = async () => {
-  const userName = new URLSearchParams(window.location.search).get("username");
+  const searchParams = new URLSearchParams(window.location.search);
+  if (searchParams.has("signup")) {
+    // Don't create a passkey on signup.
+    return;
+  }
+  const userName = searchParams.get("username");
   if (!userName) {
     showMessage("Thank you for using passkeys!");
     return;
