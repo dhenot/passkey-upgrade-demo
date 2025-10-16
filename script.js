@@ -67,5 +67,5 @@ let startConditionalRequest = async () => {
   }
 };
 
-// startConditionalRequest();
+startConditionalRequest();
 
